@@ -227,7 +227,7 @@ export default class SpeedtestAddon {
   }
 
   render() {
-    const page = document.querySelector('#page-speedtest');
+    const page = document.querySelector('#addon-speedtest-page');
     if (!page) return;
 
     this.el = page;
